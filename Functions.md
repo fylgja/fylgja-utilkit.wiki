@@ -179,6 +179,8 @@ Output:
   * default is empty,
     and normally classes can be nested inside,
     but it is usefull with `$use-xs-name` set to false
+* `$use-xs`: if the xs values should be returned
+  * default is true
 * `$use-xs-name`: if the xs value is also added as class name
   * default is true
 * `$part-of`: make mq of loop part of parent class
