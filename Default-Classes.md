@@ -1,5 +1,3 @@
-# Utilkit (classes)
-
 The default bundle of utilkit classes.
 
 Each default is found here below, at section classes.
