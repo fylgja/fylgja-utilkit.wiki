@@ -6,6 +6,7 @@
 - [contrast-ratio](#contrast-ratio)
 - [contrast](#contrast)
 - [map-deep-get](#map-deep-get)
+- [map-deep-merge](#map-deep-merge)
 - [encode-svg](#encode-svg)
 - [if-mq](#if-mq)
 - [loop-mq](#loop-mq)
@@ -89,8 +90,30 @@ $food-colors: (
     )
 );
 
-@debug map-get-deep($food-colors, "fruits", "apple");
+@debug map-deep-get($food-colors, "fruits", "apple");
 // output = green
+```
+
+## map-deep-merge
+
+Merge 2 complex maps together in 1 map.
+
+```scss
+$food-colors: (
+    "fruits": (
+        "apple": "green",
+        "banana": "yellow"
+    )
+);
+
+$more-food-colors: (
+    "fruits": (
+        "pineapple": "yellow"
+    )
+);
+
+@debug map-deep-merge($food-colors, $more-food-colors);
+// output = ("fruits": ("apple": "green", "banana": "yellow", "pineapple": "yellow"))
 ```
 
 ## encode-svg
