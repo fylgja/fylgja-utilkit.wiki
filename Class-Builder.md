@@ -1,4 +1,4 @@
-<details open><summary>Table of Contents</summary>
+<details><summary>Table of Contents</summary>
 
 - [Change name](#change-name)
 - [Set states (focus, hover)](#set-states-focus-hover)
