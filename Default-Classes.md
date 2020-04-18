@@ -5,7 +5,7 @@ The default bundle of utilkit classes.
 Each default is found here below, at section classes.
 And can be enable separately if needed.
 
-<details open><summary>Table of Contents</summary>
+<details><summary>Table of Contents</summary>
 
 - [Text](#text)
 - [Display](#display)
