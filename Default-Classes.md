@@ -1,8 +1,3 @@
-The default bundle of utilkit classes.
-
-Each default is found here below, at section classes.
-And can be enable separately if needed.
-
 <details><summary>Table of Contents</summary>
 
 - [Text](#text)
@@ -17,6 +12,11 @@ And can be enable separately if needed.
 - [Responsive classes](#responsive-classes)
 
 </details>
+
+The default bundle of utilkit classes.
+
+Each default is found here below, at section classes.
+And can be enable separately if needed.
 
 By default the utilkit will load the default util classes.
 
