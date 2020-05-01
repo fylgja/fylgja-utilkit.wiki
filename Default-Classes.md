@@ -29,7 +29,7 @@ Or if you only need parts pass them as an list to the `$utilkit-import` var.
 $utilkit-import: ("text", "media");
 ```
 
-> [For overriding defaults, checkout the class builder doc](../class-builder/README.md#overriding-default-classes).
+> [For overriding defaults, checkout the class builder doc](https://github.com/fylgja/fylgja-utilkit/wiki/Class-Builder#overriding-default-classes).
 
 ## Text
 
