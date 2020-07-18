@@ -2,6 +2,7 @@
 
 - [str-replace](#str-replace)
 - [strip-unit](#strip-unit)
+- [nth-side](#nth-side)
 - [luminance](#luminance)
 - [contrast-ratio](#contrast-ratio)
 - [contrast](#contrast)
@@ -33,6 +34,15 @@ Strips the unit from a number.
 ```scss
 @debug strip-unit(1337px);
 // output = 1337
+```
+
+## nth-side
+
+Gets a value from a list based on the side name.
+
+```
+@debug nth-side((1px 2px 3px), "left");
+// output = 2px
 ```
 
 ## luminance
