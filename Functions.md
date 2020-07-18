@@ -40,7 +40,7 @@ Strips the unit from a number.
 
 Gets a value from a list based on the side name.
 
-```
+```scss
 @debug nth-side((1px 2px 3px), "left");
 // output = 2px
 ```
